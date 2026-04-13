@@ -1,0 +1,14 @@
+{
+  "name": "uiuc-world",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.183.2",
+    "vite": "^5.4.21"
+  }
+}
